@@ -1,7 +1,8 @@
 "use client"
- 
+
 import Link from "next/link";
- 
+import Image from "next/image";
+import photo from '@/app/assests/photo_portfolio.jpg'
 export default function Home() {
   return (
     <div>
@@ -46,8 +47,16 @@ export default function Home() {
 
           {/* Right Content */}
           <div className="flex justify-center">
-            <div className="w-80 h-80 rounded-full bg-blue-100 flex items-center justify-center shadow-xl">
-              <span className="text-8xl">👨‍💻</span>
+            <div className="w-80 h-80 rounded-full bg-blue-100 
+                  flex items-center justify-center 
+                  shadow-xl overflow-hidden">
+              <Image
+                src={photo}
+                width={320}
+                height={320}
+                alt="Picture of the author"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>
